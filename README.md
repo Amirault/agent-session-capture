@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This project moved to [agent-blackbox](https://github.com/Amirault/agent-blackbox).**
+> This repository is archived and read-only. agent-blackbox continues it with its full history:
+> the same multi-source session export (Claude Code, Hermes, Warp, oz, Langfuse), plus `--until`,
+> `--grep`, prebuilt binaries and many fixes. The `--id` / `CAPTURE_MARKER` capture mode was removed;
+> see the [migration guide](https://github.com/Amirault/agent-blackbox/blob/main/CHANGELOG.md#migrating-from-agent-session-capture).
+
 <div align="center">
 
 # 🔖 agent-session-capture
